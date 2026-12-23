@@ -1,0 +1,17 @@
+{
+  "name": "codecheap",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "build": "node build.cjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "csv-parse": "^7.0.3",
+    "lucide-react": "^1.94.0",
+    "zod": "^4.6.7",
+    "webpack": "^5.98.0"
+  }
+}
